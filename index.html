@@ -80,6 +80,26 @@
             padding: 25px 35px;
         }
 
+        .nav-footer {
+            margin-top: 28px;
+            padding: 18px 0 8px;
+            border-top: 1px solid #E5E7EB;
+            text-align: center;
+            font-size: 12px;
+            color: var(--text-muted);
+            line-height: 1.7;
+        }
+
+        .nav-footer a {
+            color: var(--text-muted);
+            text-decoration: none;
+        }
+
+        .nav-footer a:hover {
+            color: var(--primary-color);
+            text-decoration: underline;
+        }
+
         .category-section {
             margin-bottom: 30px;
             scroll-margin-top: 15px;
@@ -368,6 +388,9 @@
     </div>
 
     <div class="main-content" id="mainContent">
+        <footer class="nav-footer" id="navFooter">
+            <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">沪ICP备2026070372号-1</a>
+        </footer>
     </div>
 
     <script>
@@ -508,6 +531,9 @@
             section.appendChild(grid);
             mainContent.appendChild(section);
         }
+
+        const navFooter = document.getElementById('navFooter');
+        if (navFooter) mainContent.appendChild(navFooter);
     </script>
 </body>
 </html>
